@@ -1,0 +1,111 @@
+.about {
+  padding: 80px 20px;
+  background: linear-gradient(120deg, #e0e7ff 0%, #f8fafc 100%);
+  font-family: 'Inter', Arial, sans-serif;
+  animation: fadeIn 1.2s;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 900;
+  color: #6246ea;
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  animation: fadeInDown 1s;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 2px;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-text {
+  line-height: 1.8;
+  color: #555;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  color: #232946;
+  margin-bottom: 18px;
+  animation: fadeInUp 1.2s;
+}
+
+.about-stats {
+  display: flex;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.stat {
+  background: #fff;
+  padding: 28px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(98,70,234,0.08);
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  color: #6246ea;
+  animation: fadeInUp 1.2s;
+}
+
+.about-education {
+  margin-top: 30px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px 24px;
+  box-shadow: 0 2px 8px rgba(98,70,234,0.08);
+  font-family: 'Inter', Arial, sans-serif;
+  color: #232946;
+  animation: fadeInUp 1.2s;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 60px 10px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
